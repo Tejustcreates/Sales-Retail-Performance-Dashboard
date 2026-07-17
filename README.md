@@ -88,8 +88,8 @@ Built in Tableau Public with 5 charts + 3 KPI cards:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/sales-dashboard-project.git
-cd sales-dashboard-project
+git clone https://github.com/Tejustcreates/Sales-Retail-Performance-Dashboard.git
+cd Sales-Retail-Performance-Dashboard
 
 # 2. Create virtual environment
 python3 -m venv venv
@@ -149,6 +149,6 @@ sales-dashboard-project/
 
 ## Contact
 
-**Your Name** — [your.email@example.com](mailto:tejasshende101@gmail.com)
+**Tejas Shende** — [tejasshende101@gmail.com](mailto:tejasshende101@gmail.com)
 
-Project Link: [https://github.com/<your-username>/sales-dashboard-project](https://github.com/Tejustcreates/Sales-Retail-Performance-Dashboard)
+Project Link: [https://github.com/Tejustcreates/Sales-Retail-Performance-Dashboard](https://github.com/Tejustcreates/Sales-Retail-Performance-Dashboard)
