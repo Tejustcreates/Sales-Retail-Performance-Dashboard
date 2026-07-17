@@ -149,6 +149,6 @@ sales-dashboard-project/
 
 ## Contact
 
-**Your Name** — [your.email@example.com](mailto:your.email@example.com)
+**Your Name** — [your.email@example.com](mailto:tejasshende101@gmail.com)
 
-Project Link: [https://github.com/<your-username>/sales-dashboard-project](https://github.com/<your-username>/sales-dashboard-project)
+Project Link: [https://github.com/<your-username>/sales-dashboard-project](https://github.com/Tejustcreates/Sales-Retail-Performance-Dashboard)
